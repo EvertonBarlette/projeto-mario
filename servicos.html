@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style-servicos.css">
+    <title>Serviços Disponíveis</title>
+</head>
+
+<body>
+    <img class="img-bg" src="./img/bg-servicos.jpg" alt="img-serviços">
+
+    <div class="mascara-bg"></div>
+    <div class="container">
+        <div class="caixa-info-texto-2">
+            <img class="logo-mario" src="./img/logo.png" alt="logo-site-mario">
+        </div>
+    </div>
+    <div class="txt-servicos">
+        <p class="txt1">Serviços Prestados</p>
+        <p class="txt2">Novas instalações</p>
+        <p class="txt3">Consertos gerais</p>
+    </div>
+
+    <div class="cabecalho">
+        <img class="logo-cabecalho" src="./img/logo-luigi.png" alt="logo-cabecalho">
+        <a href="./index.html">Home</a>
+        <a onclick="mostrarForm()">Fale conosco</a>
+        <a href="./servicos.html" onclick="mostrarElementos()">Nossos Serviços</a>
+    </div>
+
+    <div class="caixa-link-whatsapp">
+        <a href="https://wa.me/5555984675844?text=link%20teste." class="link-whatsapp">
+            <img src="./img/whatsapp.png" alt="img-whats">
+        </a>
+    </div>
+    <form class="formulario" action="https://formcarry.com/s/BFmRpuaiWlH" method="POST" enctype="multipart/form-data">
+        <input type="text" name="Nome" placeholder="Seu nome">
+        <input type="email" name="E-mail" placeholder="E-mail">
+        <textarea name="Problema" placeholder="Digite seu problema aqui."></textarea>
+        <button type="submit">Pedir orçamento</button>
+    </form>
+    <div class="mascara-formulario" onclick="esconderForm()"></div>
+    <script src="./scripts.js"></script>
+</body>
+
+</html>

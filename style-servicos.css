@@ -1,0 +1,277 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+    font-family: "Mukta", "sans-serif";
+}
+
+.img-bg {
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    z-index: -2;
+}
+
+.logo-mario {
+    width: 500px;
+}
+
+.cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+}
+
+.cabecalho img {
+    width: 70px;
+}
+
+.cabecalho a {
+    font-size: 24px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.cabecalho a:hover {
+    color: #c51111;
+    transition: 0.5 s ease-in-out;
+}
+
+.mascara-bg {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    background: linear-gradient(109deg,
+            rgba(10, 12, 16, 0.99) 15%,
+            rgba(10, 12, 16, 0.7) 50%,
+            rgba(10, 12, 16, 0.87) 85%);
+    z-index: -1;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100vw;
+}
+
+.container h1 {
+    align-items: center;
+}
+
+.caixa-info-texto-2 {
+    position: fixed;
+    top: 200px;
+    right: 50%;
+    transform: translateX(50%);
+}
+
+.txt-servicos {
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    bottom: 50px;
+    align-items: center;
+    gap: 50px;
+}
+
+p {
+    font-family: 'Arial Black', Impact, sans-serif;
+    font-size: 60px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 50px;
+    background: linear-gradient(to bottom, #ffffff 0%, #e1e7ed 25%, #a2b4c7 50%, #bcccdb 55%,
+            #ffffff 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.caixa-link-whatsapp {
+    position: fixed;
+    bottom: 15px;
+    right: 12px;
+}
+
+.link-whatsapp img {
+    width: 60px;
+
+}
+
+.link-whatsapp {
+    cursor: pointer;
+}
+
+form {
+    background-color: white;
+    position: fixed;
+    top: 40%;
+    left: -340px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 3px;
+    gap: 20px;
+    width: 350px;
+    z-index: 1;
+    transition: 0.5s left ease-in-out;
+    color: black;
+}
+
+form input {
+    height: 40px;
+    padding-left: 5px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    outline-color: #18d80f;
+}
+
+form textarea {
+    padding-left: 5px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    outline-color: #18d80f;
+    height: 100px;
+
+}
+
+.mascara-formulario {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    background: linear-gradient(109deg,
+            rgba(10, 12, 16, 0.99) 15%,
+            rgba(10, 12, 16, 0.7) 50%,
+            rgba(10, 12, 16, 0.99) 85%);
+    visibility: hidden;
+    transition: 0.5s visibility ease-in-out;
+}
+
+button {
+    background-color: #c51111;
+    color: white;
+    width: 200px;
+    height: 50px;
+    border-radius: 3px;
+    border: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-top: 30px;
+}
+
+@media (min-width:1280px){
+    .caixa-info-texto-2{
+        top: 100px;
+    }
+
+    .txt-servicos{
+        bottom:20px ;
+    }
+}
+
+@media (max-width:1000px) {
+    .txt-servicos p {
+        font-size: 40px;
+        gap: 40px;
+    }
+
+    .caixa-info-texto-2 img {
+        width: 450px;
+    }
+
+}
+
+@media (max-width:800px) {
+    .txt-servicos p {
+        font-size: 35px;
+    }
+
+    .caixa-info-texto-2 img {
+        width: 400px;
+    }
+
+}
+
+@media (max-width:670px) {
+
+    .cabecalho img {
+        width: 60px;
+    }
+
+    .txt-servicos p {
+        font-size: 30px;
+    }
+
+    .caixa-info-texto-2 img {
+        width: 350px;
+    }
+
+}
+
+@media (max-width:540px) {
+
+    .cabecalho a {
+        font-size: 20px;
+    }
+
+    .txt-servicos p {
+        font-size: 25px;
+    }
+
+    .caixa-info-texto-2 img {
+        width: 300px;
+    }
+
+    .txt-servicos {
+        bottom: 200px;
+    }
+
+    .link-whatsapp img {
+        width: 50px;
+    }
+
+}
+
+@media (max-width:478px){
+    .cabecalho img {
+        width: 50px;
+    }
+
+    .cabecalho a {
+        font-size: 17px;
+    }
+
+    .txt-servicos {
+        bottom: 100px;
+    }  
+    
+    
+}
+
+@media (max-width:424px){
+    .txt-servicos p {
+        font-size: 20px;
+    }
+
+    .caixa-info-texto-2 img {
+        width: 270px;
+    }
+
+    .txt-servicos {
+        bottom: 150px;
+    }
+}
+
+@media (max-width:375px){
+    .caixa-info-texto-2 {
+        top: 100px;
+    }
+}
