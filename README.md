@@ -9,4 +9,4 @@ DESKTOP <br> <br>
 <img src="https://raw.githubusercontent.com/EvertonBarlette/projeto-mario/90c3f558e6160cfd1c2cf3c654514cd30c8d0305/img/Desktop.png">
 <div align="center"><span>MOBILE</span></div> <br> <br>
 <div align="center"><img  src="https://raw.githubusercontent.com/EvertonBarlette/projeto-mario/90c3f558e6160cfd1c2cf3c654514cd30c8d0305/img/Mobile.png"/></div>  
-Deploy :globe_with_meridians: <a href="https://evertonbarlette.github.io/Projeto-zero/">https://evertonbarlette.github.io/Projeto-zero/</a>
+Deploy :globe_with_meridians: <a href="https://evertonbarlette.github.io/projeto-mario/">https://evertonbarlette.github.io/projeto-mario/</a>
